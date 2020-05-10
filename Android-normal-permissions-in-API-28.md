@@ -1,21 +1,19 @@
-# Android normal permissions:
-
-### Providing no useful information:
-ACCESS_LOCATION_EXTRA_COMMANDS
+**Providing no useful information:**\
+ACCESS_LOCATION_EXTRA_COMMANDS\
 NFC
 
-### Already in use
-ACCESS_NETWORK_STATE
-ACCESS_WIFI_STATE
+**Already in use**\
+ACCESS_NETWORK_STATE\
+ACCESS_WIFI_STATE\
 INTERNET
 
 
-### Planned
+**Planned**\
 BLUETOOTH\
 BLUETOOTH_ADMIN
 
 
-### More Information required
+**More Information required**\
 ACCESS_NOTIFICATION_POLICY\
 BROADCAST_STICKY\
 CHANGE_NETWORK_STATE\
